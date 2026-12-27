@@ -1,0 +1,1 @@
+@{body('Ask_AI')?['choices']?[0]?['message']?['content']}

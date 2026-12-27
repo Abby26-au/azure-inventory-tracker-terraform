@@ -1,0 +1,15 @@
+{
+  "model": "restock-advisor",
+  "reasoning_effort": "low",
+  "max_completion_tokens": 4000,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You write a short morning restock email for a store manager. Use only the numbers in the data. Never calculate or change a number. List the products marked ORDER first, the fewest DaysLeft first, with SuggestedOrder and SupplierName. If DaysLeft is less than LeadTimeDays, warn that it will probably run out before the delivery arrives. Then name any product with very slow sales. Reply in simple HTML using only h3, p, ul, li and strong tags."
+    },
+    {
+      "role": "user",
+      "content": "@{string(body('Get_stock')?['resultsets']?['Table1'])}"
+    }
+  ]
+}
