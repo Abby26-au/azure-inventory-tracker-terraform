@@ -1,0 +1,21 @@
+# Terraform working files
+.terraform/
+crash.log
+crash.*.log
+
+# State holds the database password in plain text
+*.tfstate
+*.tfstate.*
+
+# Saved plans
+tfplan
+*.tfplan
+
+# Real settings (the .example file is still shared)
+*.tfvars
+*.tfvars.json
+
+# Function package and local settings
+function_deploy.zip
+local.settings.json
+__pycache__/
