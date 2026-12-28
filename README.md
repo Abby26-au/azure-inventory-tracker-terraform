@@ -4,7 +4,7 @@ An event-driven inventory tracker. Each sale goes through a queue, a Python func
 
 **Result:** in my outage test, 3 of 3 sales were saved, and the queue was empty 53 seconds after restart.
 
-**Video walkthrough:** **Video walkthrough:** [Watch the 3-minute video](https://www.loom.com/share/9ad0505ccc4240a5bb16c81ba68a2a1a)
+**Video walkthrough:** [Watch the 3-minute video](https://www.loom.com/share/9ad0505ccc4240a5bb16c81ba68a2a1a)
 
 > This is a hands-on lab with sample data, not a production system. I built it from a guided lab, with corrected starter code and AI coaching. I deployed it, fixed the errors and tested it.
 
